@@ -1,5 +1,6 @@
 # Base command
 Command: `!alea 7th-sea-2nd`
+
 Shortcut: `!alea 7s2`
 
 # Description
@@ -7,11 +8,14 @@ This command will roll several d10 and will try to group them together to genera
 
 ## Simple Mode
 `!alea 7s2 -n <nuberOfDice>`
+
 This mode simply roll a certain number of dice and tries to calculate the increments using basic rules (if no modifier is attached).
 
 ## Character Mode
 `!alea 7s2 -t <traitRank> -s <skillRank>`
+
 `!alea 7s2 -t <traitRank> -s <skillRank> -b <bonusDice>`
+
 This mode, asides from rolling the dice determined by the sum of the parameters, uses the information provided to auto-activate eventual modifiers (reroll one dice, enable double increment, enable dice explosion) according to the rules. (Is also possible that future modifiers will rely on this mode to work, for example a "Joie de vivre" modifier is in the works).
 If a modifier is passed, it will compound with those deducted from the parameters.
 
