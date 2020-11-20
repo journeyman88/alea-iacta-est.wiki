@@ -1,0 +1,17 @@
+# Base command
+Command: `!alea vampire-5th`
+
+Shortcut: `!alea vt5`
+
+# Description
+This command will roll several d10 and will check for successes, this will also check for critical successes. If a hunger value is passed it will consider this for the roll (ex. if 8 dice are requested and a hunger value of 3 is passed it will roll 5 normal dice and 3 hunger dice), and eventual chance for Messy Criticals, or Bestial Failures will be communicated.
+
+## Examples
+`!alea vt5 -n <nuberOfDice>`
+`!alea vt5 -n <nuberOfDice> -u <hungerValue>`
+
+## Roll modifiers
+Passing these parameters, the associated modifier will be enabled:
+
+* `-v` : Will enable a more verbose mode that will show a detailed version of every result obtained in the roll.
+* `-r` : Will do a reroll according to the 'Willpower' rule.
