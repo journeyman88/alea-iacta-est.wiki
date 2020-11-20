@@ -7,7 +7,7 @@ Shortcut: `!alea 7s2`
 This command will roll several d10 and will try to group them together to generate the maximum number of increments, this will work in 2 different modes - Simple Mode and Character Mode - to which can be applied different modifiers.
 
 ## Simple Mode
-`!alea 7s2 -n <nuberOfDice>`
+`!alea 7s2 -n <numberOfDice>`
 
 This mode simply roll a certain number of dice and tries to calculate the increments using basic rules (if no modifier is attached).
 
