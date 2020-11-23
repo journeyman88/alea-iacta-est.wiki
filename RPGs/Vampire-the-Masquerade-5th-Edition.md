@@ -9,6 +9,7 @@ This command will roll several d10 and will check for successes, this will also 
 ## Examples
 `!alea vt5 -n <numberOfDice>`
 `!alea vt5 -n <numberOfDice> -u <hungerValue>`
+`!alea vt5 -r`
 
 ## Roll modifiers
 Passing these parameters, the associated modifier will be enabled:
