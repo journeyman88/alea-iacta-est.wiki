@@ -9,6 +9,7 @@ This command will roll a pool of several d6, then according to the 5th edition r
 ## Example
 `!alea sr5 -n <numberOfDice>`
 `!alea sr5 -n <numberOfDice> -l <limitValue>`
+`!alea sr5 -s`
 
 ## Roll modifiers
 Passing these parameters, the associated modifier will be enabled:
