@@ -14,4 +14,4 @@ This command will roll several d10 and will check for successes, this will also 
 Passing these parameters, the associated modifier will be enabled:
 
 * `-v` : Will enable a more verbose mode that will show a detailed version of every result obtained in the roll.
-* `-r` : Will do a reroll according to the 'Willpower' rule.
+* `-r` : Will do a reroll - based on the last result obtained by the user - according to the 'Willpower' rule. Requires that the last roll of the user was of this system and that was done in the last 2 minutes.
