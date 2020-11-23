@@ -15,4 +15,4 @@ Passing these parameters, the associated modifier will be enabled:
 
 * `-v` : Will enable a more verbose mode that will show a detailed version of every result obtained in the roll.
 * `-p` : Will enable a the 'Push the Limit' mode, enabling the Rule of Six and ignoring an eventual limit.
-* `-s` : Will enable a the 'Second Chance' mode, rolling a first time and then rerolling all dice that generated a Miss.
+* `-s` : Will enable a the 'Second Chance' mode, rerolling all dice in the previous roll that generated a Miss. Requires that the last roll of the user was of this system and that was done in the last 2 minutes.
